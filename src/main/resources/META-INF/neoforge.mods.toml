@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "iris_leather_fix"
+version = "1.0.0"
+displayName = "Iris Leather Fix"
+authors = "Starkslab"
+description = "Workaround for IrisShaders/Iris #2751 (leather armor overlay UV corruption under Iris shaders on NeoForge 1.21.1)."
+
+[[mixins]]
+config = "iris_leather_fix.mixins.json"
+
+[[dependencies.iris_leather_fix]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.iris_leather_fix]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"
